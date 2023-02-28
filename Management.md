@@ -1,6 +1,4 @@
-# Github projects and how to use it for dqualizer
-
-## Installation
+## Get Started
 
 > ⚠️ **If you create a private repository**: You need to add the organization secrets to the repository secrets since our current plan does not allow for organization secrets in private repositories!
 
